@@ -3,6 +3,8 @@ In this proyecto I used the chrome ax dev tools plugin.
 I'm going to show the implementation of accessibility in each of the pages developed. showing 0 accessibility errors.
 
 ## Home Page
+![image](https://user-images.githubusercontent.com/66263776/212553795-f8e5268a-0569-4d98-a727-698c69191fa9.png)
+
 
 ## Artwork List
 ![image](https://user-images.githubusercontent.com/66263776/212551630-84dcd9a7-0119-4d23-b7b8-837a196afe1c.png)
