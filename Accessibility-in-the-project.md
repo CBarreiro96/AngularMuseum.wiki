@@ -3,22 +3,22 @@ In this proyecto I used the chrome ax dev tools plugin.
 I'm going to show the implementation of accessibility in each of the pages developed. showing 0 accessibility errors.
 
 ## Home Page
-![image](https://user-images.githubusercontent.com/66263776/212554543-3af4922f-c2f6-4468-bbe1-60ffd522771c.png)
+![image](https://user-images.githubusercontent.com/66263776/212554649-7a851133-04ca-46a7-acba-ae63a3b1cbf7.png)
 
 
 ## Artwork List
-![image](https://user-images.githubusercontent.com/66263776/212551630-84dcd9a7-0119-4d23-b7b8-837a196afe1c.png)
+![image](https://user-images.githubusercontent.com/66263776/212554728-9f945b48-cc88-444f-b4a3-bfd27a315c20.png)
 
 ## Artwork Detail
-![image](https://user-images.githubusercontent.com/66263776/212552166-e27ebaf4-d213-4535-ba79-3be99acc775c.png)
+![image](https://user-images.githubusercontent.com/66263776/212554767-67d68812-b31b-4d0d-a12f-35f5f9c0ad19.png)
 
 
 ## Artist List
-![image](https://user-images.githubusercontent.com/66263776/212551714-ac2213c5-424e-4d7c-abac-2b654eb7a923.png)
+![image](https://user-images.githubusercontent.com/66263776/212554803-d370231d-6a5e-4ed2-b440-bc8a7abe35c6.png)
 
 ## Movement List
-![image](https://user-images.githubusercontent.com/66263776/212551997-dc43c5ad-2f4c-4112-8646-0051af3f62d7.png)
+![image](https://user-images.githubusercontent.com/66263776/212554832-dd0b07c3-6ff4-465b-be76-d0dd5063867c.png)
 
 ## Movement Detail
-![image](https://user-images.githubusercontent.com/66263776/212552058-4055c0a2-bb71-43df-8310-e6984afd4bcf.png)
+![image](https://user-images.githubusercontent.com/66263776/212554853-cdc3a095-f777-43fd-8979-b5b8bdd24d7a.png)
 
