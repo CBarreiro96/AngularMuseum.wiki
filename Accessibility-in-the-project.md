@@ -7,6 +7,10 @@ I'm going to show the implementation of accessibility in each of the pages devel
 ## Artwork List
 ![image](https://user-images.githubusercontent.com/66263776/212551630-84dcd9a7-0119-4d23-b7b8-837a196afe1c.png)
 
+## Artwork Detail
+![image](https://user-images.githubusercontent.com/66263776/212552166-e27ebaf4-d213-4535-ba79-3be99acc775c.png)
+
+
 ## Artist List
 ![image](https://user-images.githubusercontent.com/66263776/212551714-ac2213c5-424e-4d7c-abac-2b654eb7a923.png)
 
